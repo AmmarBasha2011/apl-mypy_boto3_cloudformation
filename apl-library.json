@@ -1,0 +1,20 @@
+{
+  "name": "mypy_boto3_cloudformation",
+  "package": "mypy-boto3-cloudformation",
+  "version": "1.0.0",
+  "title": "مكتبة mypy_boto3_cloudformation — مكتبة mypy_boto3_cloudformation للغة APL للغة APL",
+  "description": "مكتبة mypy_boto3_cloudformation للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_cloudformation.",
+  "entry": "mypy_boto3_cloudformation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypy-boto3-cloudformation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mypy_boto3_cloudformation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_cloudformation"
+}
